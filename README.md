@@ -1,3 +1,5 @@
+<p align="center"><a href="https://mattsfreedomapps.com/MattsVerifier"><img src="https://mattsfreedomapps.com/assets/download-button.png" alt="Download Matt's Verifier free at MattsFreedomApps.com" width="320"></a></p>
+
 # <img width="24" height="24" alt="icon" src="https://github.com/user-attachments/assets/135cac6c-9f56-4d17-8cd9-eb309d9a3ef3" /> Matt's Verifier
 
 Matt's Verifier is a proof-of-concept address verification tool that cross-references up to 10 geocoding services in parallel and determines the correct street-frontage location. It also serves as a practical test bed for evaluating geocoding service accuracy and consistency across providers.
