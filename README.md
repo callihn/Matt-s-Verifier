@@ -6,7 +6,11 @@ Matt's Verifier is a proof-of-concept address verification tool that cross-refer
 
 #### 📦 Downloads
 
-[![Get the App](https://img.shields.io/github/v/release/callihn/Matt-s-Verifier?style=for-the-badge&label=%F0%9F%8C%A4%20Get%20the%20Latest%20Version&color=2ea44f)](https://github.com/callihn/Matt-s-Verifier/releases/latest)
+**Current version: 2.5.1**
+
+⬇️ **[Download Matt's Verifier from MattsFreedomApps.com](https://mattsfreedomapps.com/download/MattsVerifier)**
+
+App page: [MattsFreedomApps.com/MattsVerifier](https://mattsfreedomapps.com/MattsVerifier) · [Privacy Policy](https://mattsfreedomapps.com/apps/matts-verifier/privacy) · Support: [support@mattsfreedomapps.com](mailto:support@mattsfreedomapps.com)
 
 ---
 
@@ -68,5 +72,5 @@ Map data © OpenStreetMap contributors.
 
 ### 📜 Legal / Compliance
 - **OSM attribution updated** — Map tiles now link to ODbL copyright page; Esri satellite layer shows full data-source credits
-- **User-Agent compliance** — All map data requests use descriptive "MattsVerifier/2.5.0" User-Agent for API policy compliance
+- **User-Agent compliance** — All map data requests use descriptive "MattsVerifier/2.5.1" User-Agent for API policy compliance
 
