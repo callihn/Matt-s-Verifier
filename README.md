@@ -76,3 +76,6 @@ Map data © OpenStreetMap contributors.
 - **OSM attribution updated** — Map tiles now link to ODbL copyright page; Esri satellite layer shows full data-source credits
 - **User-Agent compliance** — All map data requests use descriptive "MattsVerifier/2.5.1" User-Agent for API policy compliance
 
+---
+
+© 2026 Matthew L. A. Callihan — Matt's Freedom Apps. All rights reserved.
